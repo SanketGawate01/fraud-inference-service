@@ -194,7 +194,7 @@ Open `data/drift_report.html` in a browser to inspect feature-level distribution
 
 ## Author
 
-**Sanket Gawate** — [GitHub](https://www.google.com/search?q=https://github.com/SanketGawate01)
+**Sanket Gawate**
 
 ```
 
