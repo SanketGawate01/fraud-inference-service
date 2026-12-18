@@ -3,9 +3,9 @@
 A production-grade, containerized fraud risk scoring microservice built with **LightGBM**, **ONNX Runtime**, **Async FastAPI**, **Redis**, **Docker Compose**, **Locust**, and **Evidently AI**.
 
 Designed to demonstrate low-latency tabular inference, real-time user velocity feature engineering, schema validation, load testing, and automated data drift monitoring.
+## Architecture 
 
 ```markdown
-## Architecture
 
 
                         ┌──────────────────────────────────────────────┐
