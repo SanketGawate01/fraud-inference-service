@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+
+# Raw datasets & live logs (GitHub 100MB limit se bachne ke liye)
+Fraud Risk Inference Service/
+data/raw/
+data/production_logs.csv
+data/drift_report.html
